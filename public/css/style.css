@@ -1,0 +1,258 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+}
+
+/* menu atas warna merah */
+.menu {
+    background-color: #8b1a2b;
+    padding: 15px 30px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+/* kotak isi warna putih */
+.isi {
+    background-color: white;
+    width: 900px;
+    max-width: 95%;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #8b1a2b;
+}
+
+/* tabel */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #aaaaaa;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #8b1a2b;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* form */
+input, select {
+    padding: 6px;
+    width: 300px;
+    max-width: 100%;
+    margin-bottom: 12px;
+}
+
+/* tombol */
+.tombol {
+    background-color: #8b1a2b;
+    color: white;
+    padding: 7px 14px;
+    border: none;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.tombol-abu {
+    background-color: #777777;
+}
+
+a {
+    color: #8b1a2b;
+}
+
+/* kotak filter di halaman daftar */
+.filter {
+    background-color: #f2f2f2;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+.filter input, .filter select {
+    width: auto;
+    margin-bottom: 0;
+    margin-right: 10px;
+}
+
+/* halaman tambah tiket dibagi dua kolom */
+.dua-kolom {
+    display: flex;
+    gap: 30px;
+}
+
+.kiri {
+    width: 50%;
+}
+
+.kanan {
+    width: 50%;
+    background-color: #f2f2f2;
+    padding: 15px;
+}
+
+.kanan h3 {
+    margin-top: 0;
+    color: #8b1a2b;
+}
+
+/* kotak ringkasan angka */
+.kartu-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.kartu {
+    flex: 1;
+    background-color: #f2f2f2;
+    border-left: 5px solid #8b1a2b;
+    padding: 12px;
+    font-size: 14px;
+}
+
+.kartu b {
+    display: block;
+    font-size: 22px;
+    color: #8b1a2b;
+}
+
+.jumlah {
+    color: #555555;
+    font-size: 14px;
+}
+
+.catatan {
+    font-size: 14px;
+    color: #555555;
+}
+
+/* form tambah tiket: isian memenuhi kolom kiri */
+.kiri input, .kiri select {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.kiri input[type="checkbox"] {
+    width: auto;
+    margin: 0 6px 0 0;
+}
+
+.kotak-judul {
+    background-color: #f2f2f2;
+    border-left: 5px solid #8b1a2b;
+    padding: 8px 12px;
+    margin: 0 0 15px 0;
+    font-weight: bold;
+}
+
+/* pilihan benefit berbentuk kotak */
+.judul-benefit {
+    margin: 5px 0 3px 0;
+    font-weight: bold;
+}
+
+.petunjuk-benefit {
+    margin: 0 0 8px 0;
+    font-size: 13px;
+    color: #555555;
+}
+
+.grid-benefit {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.benefit {
+    display: flex;
+    align-items: center;
+    border: 1px solid #cccccc;
+    padding: 8px 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.benefit:hover {
+    background-color: #f2f2f2;
+}
+
+.benefit:has(input:checked) {
+    border-color: #8b1a2b;
+    background-color: #f6e9eb;
+}
+
+.benefit input {
+    margin-right: 10px;
+}
+
+.benefit b {
+    display: block;
+}
+
+.benefit small {
+    color: #666666;
+}
+/* ===== TAMBAHAN: samakan bentuk dengan Modul A (sudut membulat) ===== */
+/* paste di bagian PALING BAWAH public/css/style.css */
+
+.isi {
+    width: 1000px;
+    border-radius: 10px;
+    padding: 25px 30px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.tombol {
+    border-radius: 6px;
+    display: inline-block;
+}
+
+input, select, textarea {
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+/* kotak benefit di form */
+.kotak-benefit {
+    border-radius: 8px;
+}
+
+/* tabel: sudut luar membulat */
+table {
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #aaaaaa;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    border: none;
+    border-bottom: 1px solid #dddddd;
+    border-right: 1px solid #dddddd;
+}
+
+th:last-child, td:last-child {
+    border-right: none;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
